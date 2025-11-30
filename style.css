@@ -1,0 +1,99 @@
+body{
+    background-color: white;
+    align-items: center;
+}
+#simple_intro{
+   align-items: center;
+    color: rgb(31, 30, 29);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.split-section{
+    display: flex;
+    align-items: center; 
+    gap: 30px;
+    padding: 20px;
+    
+}
+.left-text{
+   align-items: center;
+    margin-left: 25%;
+}
+
+
+.split-section {
+    display: flex; 
+    align-items: center; 
+   gap:0px;
+    
+}
+.right-image{
+  text-align: center;
+   width: 80%; 
+    height: auto; 
+    display: block; 
+}
+img{
+    margin-right: 25%;
+    width:50%;
+    height:40%;
+
+}
+
+/* Navigation Bar Container */
+#main-nav {
+    
+    width: 100%;
+    padding: 10px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    
+}
+
+/* List Formatting */
+#main-nav ul {
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+    text-align: right; 
+}
+
+
+#main-nav ul li {
+    display: inline-block; 
+    margin: 0 18px; 
+}
+
+
+#main-nav ul li a {
+    color: black; 
+    text-decoration: none; 
+    font-weight: 500;
+    padding: 5px 0; 
+    transition: color 0.3s;
+}
+#resume_btn{
+background-color: #FF6464; 
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px 20px; 
+    border-radius: 0px;
+    cursor: pointer; 
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: #ece9e9;
+}
+#resume_btn:hover {
+    background-color: #e05c5c; 
+    color: white; 
+    transform: scale(1.05); 
+}
+
+.first_section{
+    
+    display: flex;
+    align-items: center; 
+    padding: 10px; 
+    background-color: #EDF7FA;
+}
+
+    
